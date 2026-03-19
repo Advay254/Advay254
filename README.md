@@ -30,9 +30,11 @@ I build **production-grade automation ecosystems and digital products** that pun
 
 ## 🧠 What I Do
 
-<table>
-<tr>
-<td width="55%">
+<div align="center">
+<img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyMmpnNmQ4dnk2OWR3aDNhajRubXBhNHdlbW1pYWRzMHpudnFqZGYwcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" width="480" alt="What I Do" />
+</div>
+
+<br/>
 
 I specialize in **practical digital products** — tools, bots, and systems that solve real problems without unnecessary complexity.
 
@@ -44,15 +46,6 @@ My work focuses on:
 - 🔌 **API Microservices** — High-performance, purpose-built services designed for automation pipelines
 - ☁️ **Free-Tier Infrastructure** — Full production systems deployed without credit cards
 - 🧠 **System Thinking** — Connecting ideas into working, self-sustaining products
-
-</td>
-<td width="45%">
-
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExanB6Z2xpbGJzYzQ2OWNha2p1c3dnZTBpNmpkMTNoeG5oczZqNm1oMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/ZVik7pBtu9dNS/giphy.gif" width="100%" alt="Automation" />
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -189,6 +182,12 @@ graph LR
 ---
 
 ## 🤝 Collaboration
+
+<div align="center">
+<img src="https://media4.giphy.com/media/v1.Y2lkPTZjMDliOTUyenIzZDBkY2Jjbjh3b2tydzZ3eDZ1anVnaTJnc2FxYXN4bzYwOWkxbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PI3QGKFN6XZUCMMqJm/giphy.gif" width="480" alt="Collaboration" />
+</div>
+
+<br/>
 
 Open to working on projects involving:
 
